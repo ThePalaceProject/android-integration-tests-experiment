@@ -31,7 +31,7 @@
 
     <!-- Dependencies. -->
     <org.junit.version>6.0.1</org.junit.version>
-    <io.appium.version>10.0.0</io.appium.version>
+    <io.appium.version>10.1.1</io.appium.version>
   </properties>
 
   <build>
